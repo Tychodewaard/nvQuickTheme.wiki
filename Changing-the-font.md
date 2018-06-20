@@ -1,6 +1,6 @@
 In order to change the font you have to do the following steps:
 1. Load the fonts
-src - scss - components - _fonts.scss
+src - scss - components - _fonts.scss <br/>
 That's where you add the fonts and the weights like bold or font-weight: 600
 
 If you want to include Google fonts here, you have to ....**add later**
