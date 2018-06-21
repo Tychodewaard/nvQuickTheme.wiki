@@ -1,4 +1,4 @@
-You can change the button style in:<br/>
+**You can change the button style in:**<br/>
 src - scss - components - _buttons.scss
 
 **Change border radius**<br/>
