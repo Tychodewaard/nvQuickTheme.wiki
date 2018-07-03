@@ -1,8 +1,8 @@
 If you want the navigation item in the topmenu to have another color when selected, you need to add a rule in the _nav.scss
 <br/> to have the color like the secondary color, you need to add: 
-'li.active > a {background:$secondary-color;}`
+`li.active > a {background:$secondary-color;}`
 
-The total code will look like:
+The total code will look like:<br/>
 `/* Main Navigation */
 .nav-main {
   justify-content:space-between;
